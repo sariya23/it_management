@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="40" viewBox="0 0 660 40" role="img" aria-labelledby="title">
+  <title id="title">Место освободилось → Клиент получил приглашение → Клиент подтвердил запись</title>
+  <g fill="#edf3f8">
+    <rect width="202" height="40" rx="4"/>
+    <rect x="229" width="202" height="40" rx="4"/>
+    <rect x="458" width="202" height="40" rx="4"/>
+  </g>
+  <g fill="none" stroke="#4b5965" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M207 20h17m-5-4 5 4-5 4"/>
+    <path d="M436 20h17m-5-4 5 4-5 4"/>
+  </g>
+  <g fill="#233646" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">
+    <text x="101" y="24.5">Место освободилось</text>
+    <text x="330" y="24.5">Клиент получил приглашение</text>
+    <text x="559" y="24.5">Клиент подтвердил запись</text>
+  </g>
+</svg>
