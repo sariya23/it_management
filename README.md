@@ -9,6 +9,9 @@
 | Задание | Материалы |
 | --- | --- |
 | Модуль 1, практическое задание № 1. Формирование кейса проекта | [Описание задания](assignments/01-project-case/README.md) · [Markdown](assignments/01-project-case/case.md) · [PDF](assignments/01-project-case/case.pdf) · [Версия сдачи](https://github.com/sariya23/it_management/tree/assignment-01-submitted/assignments/01-project-case) |
+| Модуль 1, практическое задание № 2. Работа с Product Backlog в рамках Kanban-метода | [Описание и исходники](assignments/02-product-backlog) · [Отчёт с приложениями](assignments/02-product-backlog/report.pdf) · [Карта историй](assignments/02-product-backlog/story-map.pdf) · [Kanban-доска](assignments/02-product-backlog/kanban-board.pdf) |
+
+Три PDF второго задания можно проверить без доступа к Weeek. Отчёт включает контекст кейса, оценки и приоритеты, карту, снимки доски и декомпозицию задач.
 
 ## Как устроен репозиторий
 
